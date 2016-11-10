@@ -15,9 +15,6 @@ Besides: Its really faster to get to the real work of writing notes and
 processing issues - like we should get the code written instead of loosing
 time in the mere access to the tools we'd like to use.
 
-* [Issues](https://gitlab.com/backendzeit/markdown-demo/blob/trackdown/issues.md)
-* [Roadmap](https://gitlab.com/backendzeit/markdown-demo/blob/trackdown/roadmap.md)
-
 * [Wiki Setup](wiki)
 * [Ticketing Setup](issues)
 
@@ -43,7 +40,7 @@ with the naming and linking conventions induced by [GitLab][gitlab]'s and
 
 ## Ticketing
 
-None of the tools and platforms I came accross brings this nice setup, we noe
+None of the tools and platforms I came accross brings this nice setup, we now
 have for wiki and code to the issues level. So I decided to come up with my
 own small tool [TrackDown][trackdown].
 
