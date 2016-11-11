@@ -18,16 +18,25 @@ time in the mere access to the tools we'd like to use.
 * [Wiki Setup](wiki)
 * [Ticketing Setup](issues)
 
+The approach given here would be portable to at least [Mercurial][hg], where
+the necessary hosting / server options exist for the Wiki part, with the
+exception of the details of the Ticket outline here (see below).
+
 ## Code
 
-Nothing special in that area: You simple use [GIT][git]. The approach given here
-would be portable to at least hg.
+Nothing special in that area: You simple use [GIT][git] and all the files and
+tooling necessary in your source code repository. 
 
 ## Wiki
 
-We limit ourselves to platforms like [Github][github], [Bitbucket][bitbucket],
-or [GitLab][gitlab] or the on premise installations of [Bitbucket][bitbucket]
-or [GitLab][gitlab].
+We limit ourselves to platforms like [Github][github], [Bitbucket][bitbucket]
+[Deveo][deveo], or [GitLab][gitlab] or the on premise installations of 
+[Bitbucket][bitbucket] or [GitLab][gitlab].
+
+The members of this set of services provides us with a wiki component, where 
+we can setup and edit notes and documentation online, while we still can get
+a [GIT][git] clone of the repository with a set of simple markdown files. These
+can be viewed and edited locally and disconnected and synced later.
 
 Additionally it is possible to use the markdown based wiki locally together
 with the [MDWiki][mdwiki] viewer.
@@ -51,11 +60,17 @@ The advantage of this approach is, that you never - like with the separate
 wiki repositories - are in a situation, where you don't have the issues at
 hand locally.
 
+Also this part of the approach cannot be used out of the box with [Mercurial][hg],
+since there is no similar solution like [TrackDown][trackdown] which works with
+[Mercurial][hg].
+
 [mdwiki]: http://mdwiki.info
 [markdown]: https://daringfireball.net/projects/markdown/
 [git]: http://git-scm.com/
+[hg]: https://www.mercurial-scm.org/
 [bitbucket]: https://bitbucket.org/
 [gitlab]: https://gitlab.com/
 [github]: https://github.com/
+[deveo]: https://deveo.com/
 [trackdown]: http://mgoellnitz.github.io/trackdown/
 [mdwiki]: http://mdwiki.info
