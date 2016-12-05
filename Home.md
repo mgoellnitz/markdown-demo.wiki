@@ -29,7 +29,7 @@ while [Github][github], [PikaCode][pikacode], and [Bitbucket][bitbucket] use a
 capital first letter.
 
 * [GitLab](https://gitlab.com/backendzeit/markdown-demo) (Main)
-* [Bitbucket](bitbucket.org/backendzeit/markdown-demo)
+* [Bitbucket](https://bitbucket.org/backendzeit/markdown-demo)
 * [GitHub](https://github.com/mgoellnitz/markdown-demo)
 * [PikaCode](http://v2.pikacode.com/backendzeit/markdown-demo)
 
