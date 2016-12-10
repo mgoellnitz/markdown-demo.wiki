@@ -84,8 +84,8 @@ The advantage of this approach is, that you never - like with the separate
 wiki repositories - are in a situation, where you don't have the issues at
 hand locally.
 
-For [Mercurial][hg] you have to use the lates snapshot version of the tool at 
-the time of writing these notes here.
+For [Mercurial][hg] you have to use the latest snapshot version of the tool at 
+the time of writing of these notes here.
 
 [mdwiki]: http://mdwiki.info
 [markdown]: https://daringfireball.net/projects/markdown/
