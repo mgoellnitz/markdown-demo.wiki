@@ -15,7 +15,7 @@ trackdown.sh init
 trackdown.sh use
 git push origin trackdown
 git add .gitignore
-git commit -m "..." .gitignore
+git commit -m "Add TrackDown relevant ignores" .gitignore
 git push
 ```
 
