@@ -87,6 +87,11 @@ hand locally.
 For [Mercurial][hg] you have to use the latest snapshot version of the tool at 
 the time of writing of these notes here.
 
+
+## Related Projects
+
+[RemarkJS][remarkjs] brings related functionality to the area of slide development and presentation.
+
 [mdwiki]: http://mdwiki.info
 [markdown]: https://daringfireball.net/projects/markdown/
 [git]: http://git-scm.com/
@@ -98,3 +103,4 @@ the time of writing of these notes here.
 [pikacode]: https://v2.pikacode.com/
 [trackdown]: http://mgoellnitz.github.io/trackdown/
 [mdwiki]: http://mdwiki.info
+[remarkjs]: https://remarkjs.com/
