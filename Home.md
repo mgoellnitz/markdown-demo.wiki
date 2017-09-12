@@ -46,6 +46,8 @@ account with them, the example should be visible with
 
 * [Helix Team Hub](https://helixteamhub.cloud/provocon/projects/markdown-demo/)
 
+Also this solution only provides [GIT][git] based wiki support.
+
 ## Code
 
 Nothing special in that area: You simple use [Mercurial][hg] and all the files 
@@ -54,8 +56,8 @@ and tooling necessary in your source code repository.
 ## Wiki
 
 We limit ourselves to platforms like [GitLab][gitlab], [Bitbucket][bitbucket],
-[Github][github], [PikaCode][pikacode], or [Deveo][deveo] or the on premise 
-installations of [Bitbucket][bitbucket] or [GitLab][gitlab].
+[Github][github], [PikaCode][pikacode], or [Helix Team Hub][hth] or the on 
+premises installations of [Bitbucket][bitbucket] or [GitLab][gitlab].
 
 The members of this set of services provide us with a wiki component, where 
 we can setup and edit notes and documentation online, while we still can get
