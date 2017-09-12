@@ -14,7 +14,8 @@ immediately as you write the code since the wiki to hold that is remote.
 As a side note, you should not go for any repository hosting solution for you
 source code, which does not present you a decent web frontend for the less
 technically minded project participants to share information which others were
-able to "clone" to have it in their personal project perspective right available.
+able to "clone" to have it in their personal project perspective right 
+available.
 
 Besides: Its really faster to get to the real work of writing notes and
 processing issues done - like we should get the code written instead of loosing
@@ -34,16 +35,16 @@ capital first letter.
 * [GitHub](https://github.com/mgoellnitz/markdown-demo)
 * [PikaCode](http://v2.pikacode.com/backendzeit/markdown-demo)
 
-The approach given here also is portable to at least [Mercurial][hg], where I am
-only aware of one provider of public repositories [Bitbucket][bitbucket].
+The approach given here also is portable to at least [Mercurial][hg], where I 
+am only aware of one provider of public repositories [Bitbucket][bitbucket].
 
 * [Bitbucket](https://bitbucket.org/backendzeit/markdown-hg-demo)
 
-For both, [GIT][git] and [Mercurial][hg], also [Deveo][deveo] is a option, but
-I am not able to present a public view on it. If you have an account with them,
-the example should be visible with.
+For both, [GIT][git] and [Mercurial][hg], also [Helix Team Hub][hth] is an 
+option, but I am not able to present a public view on it. If you have an 
+account with them, the example should be visible with
 
-* [Deveo](https://app.deveo.com/provocon/projects/markdown-demo)
+* [Helix Team Hub](https://helixteamhub.cloud/provocon/projects/markdown-demo/)
 
 ## Code
 
@@ -90,7 +91,8 @@ the time of writing of these notes here.
 
 ## Related Projects
 
-[RemarkJS][remarkjs] brings related functionality to the area of slide development and presentation.
+[RemarkJS][remarkjs] brings related functionality to the area of slide 
+development and presentation.
 
 [mdwiki]: http://mdwiki.info
 [markdown]: https://daringfireball.net/projects/markdown/
@@ -99,7 +101,7 @@ the time of writing of these notes here.
 [bitbucket]: https://bitbucket.org/
 [gitlab]: https://gitlab.com/
 [github]: https://github.com/
-[deveo]: https://deveo.com/
+[hth]: https://www.perforce.com/products/helix-teamhub
 [pikacode]: https://v2.pikacode.com/
 [trackdown]: http://mgoellnitz.github.io/trackdown/
 [mdwiki]: http://mdwiki.info
