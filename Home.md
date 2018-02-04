@@ -28,7 +28,8 @@ To test the setup on as many relevant or technically possible platforms, this
 repository is held in sync in the following locations - some of them with one
 slight modification: [GitLab][gitlab] has a lowercase home as Wiki homepage, 
 while [Github][github], [PikaCode][pikacode], and [Bitbucket][bitbucket] use a 
-capital first letter.
+capital first letter. We should have started the other way round, since
+[GitLab][gitlab] would have accepted a capital letter Home homepage.
 
 * [GitLab](https://gitlab.com/backendzeit/markdown-demo) (Main)
 * [Bitbucket](https://bitbucket.org/backendzeit/markdown-demo)
@@ -47,6 +48,9 @@ account with them, the example should be visible with
 * [Helix Team Hub](https://helixteamhub.cloud/provocon/projects/markdown-demo/)
 
 Also this solution only provides [GIT][git] based wiki support.
+
+Also Microsoft's [Visual Studio Team Services][css] now supports [GIT][git]
+and markdown based wikis, which also can be cloned as [GIT][git]-repositories.
 
 ## Code
 
@@ -87,10 +91,6 @@ The advantage of this approach is, that you never - like with the separate
 wiki repositories - are in a situation, where you don't have the issues at
 hand locally.
 
-For [Mercurial][hg] you have to use the latest snapshot version of the tool at 
-the time of writing of these notes here.
-
-
 ## Related Projects
 
 [RemarkJS][remarkjs] brings related functionality to the area of slide 
@@ -104,6 +104,7 @@ development and presentation.
 [gitlab]: https://gitlab.com/
 [github]: https://github.com/
 [hth]: https://www.perforce.com/products/helix-teamhub
+[vss]: https://www.visualstudio.com/team-services/
 [pikacode]: https://v2.pikacode.com/
 [trackdown]: http://mgoellnitz.github.io/trackdown/
 [mdwiki]: http://mdwiki.info
