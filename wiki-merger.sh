@@ -1,5 +1,5 @@
 #!/bin/bash
-for i in bitbucket pikacode github hth ; do
+for i in bitbucket pikacode github hth deveo microsoft ; do
   echo $i
   git checkout $i
   git merge -m "Merge from mainline" master
