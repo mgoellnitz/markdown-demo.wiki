@@ -27,14 +27,14 @@ time in the mere access to the tools we'd like to use.
 To test the setup on as many relevant or technically possible platforms, this
 repository is held in sync in the following locations - some of them with one
 slight modification: [GitLab][gitlab] has a lowercase home as Wiki homepage, 
-while [Github][github], [PikaCode][pikacode], and [Bitbucket][bitbucket] use a 
+while [Github][github], and [Bitbucket][bitbucket] use a
 capital first letter. We should have started the other way round, since
 [GitLab][gitlab] would have accepted a capital letter Home homepage.
 
 * [GitLab](https://gitlab.com/backendzeit/markdown-demo) (Main)
 * [Bitbucket](https://bitbucket.org/backendzeit/markdown-demo)
 * [GitHub](https://github.com/mgoellnitz/markdown-demo)
-* [PikaCode](http://v2.pikacode.com/backendzeit/markdown-demo)
+* [CodeBerg](https://codeberg.org/backendzeit/markdown-demo)
 
 The approach given here also is portable to at least [Mercurial][hg], where I 
 am only aware of one provider of public repositories [Bitbucket][bitbucket].
@@ -60,7 +60,7 @@ and tooling necessary in your source code repository.
 ## Wiki
 
 We limit ourselves to platforms like [GitLab][gitlab], [Bitbucket][bitbucket],
-[Github][github], [PikaCode][pikacode], or [Helix Team Hub][hth] or the on 
+[Github][github], [CodeBerg][codeberg], or [Helix Team Hub][hth] or the on
 premises installations of [Bitbucket][bitbucket] or [GitLab][gitlab].
 
 The members of this set of services provide us with a wiki component, where 
@@ -105,7 +105,7 @@ development and presentation.
 [github]: https://github.com/
 [hth]: https://www.perforce.com/products/helix-teamhub
 [vss]: https://www.visualstudio.com/team-services/
-[pikacode]: https://v2.pikacode.com/
+[codeberg]: https://codeberg.org/
 [trackdown]: http://mgoellnitz.github.io/trackdown/
 [mdwiki]: http://mdwiki.info
 [remarkjs]: https://remarkjs.com/
