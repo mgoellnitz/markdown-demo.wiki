@@ -49,8 +49,8 @@ account with them, the example should be visible with
 
 Also this solution only provides [GIT][git] based wiki support.
 
-Also Microsoft's [Visual Studio Team Services][css] now supports [GIT][git]
-and markdown based wikis, which also can be cloned as [GIT][git]-repositories.
+Also Microsoft's [Azure Repos][azrepo] now supports [GIT][git] and markdown
+based wikis, which also can be cloned as [GIT][git]-repositories.
 
 ## Code
 
@@ -104,7 +104,7 @@ development and presentation.
 [gitlab]: https://gitlab.com/
 [github]: https://github.com/
 [hth]: https://www.perforce.com/products/helix-teamhub
-[vss]: https://www.visualstudio.com/team-services/
+[azrepo]: https://azure.microsoft.com/de-de/services/devops/
 [codeberg]: https://codeberg.org/
 [trackdown]: http://mgoellnitz.github.io/trackdown/
 [mdwiki]: http://mdwiki.info
